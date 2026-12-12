@@ -15,7 +15,7 @@
    <kbd>
   <a href="https://toky-rabehaja.vercel.app" title="Portfolio"><img src="https://img.shields.io/badge/-Portfolio-0ea5e9?style=flat&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/toky-rabehaja" title="LinkedIn"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?style=flat&logo=Linkedin&logoColor=white" /></a>  
-  <a href="mailto:tokywilly03@gmail.com" title="Email"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:tokyrabehaja.pro@gmail.com" title="Email"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
   </kbd>
 </p>
 
