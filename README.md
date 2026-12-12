@@ -88,4 +88,3 @@ Currently available for freelance projects involving React, Next.js, .NET, and m
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0ea5e9&height=80&section=footer"/>
 </p>
 
-<p align="center"><a href="https://portfolio-six-ochre-60.vercel.app/en"><sub>portfolio</sub></a></p>
